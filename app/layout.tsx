@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import StructuredData from "@/components/StructuredData";
+import { SITE_URL } from "@/lib/site";
 
 import {
   Space_Grotesk,
@@ -31,7 +32,7 @@ const ibmPlexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-    metadataBase: new URL("https://fatimaanani.dev"),
+    metadataBase: new URL(SITE_URL),
   title: "Fatima Anani | Portfolio",
   description:
     "Portfolio of Fatima Anani, a Computer Science graduate building thoughtful web, mobile, and AI-powered experiences.",

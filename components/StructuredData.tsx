@@ -1,17 +1,19 @@
 
+import { SITE_URL } from "@/lib/site";
+
 export default function StructuredData() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
-    "@id": "https://fatimaanani.dev/#profile",
-    url: "https://fatimaanani.dev/",
+    "@id": `${SITE_URL}/#profile`,
+    url: `${SITE_URL}/`,
     name: "Fatima Anani | Full-Stack Developer",
 
     mainEntity: {
       "@type": "Person",
-      "@id": "https://fatimaanani.dev/#person",
+      "@id": `${SITE_URL}/#person`,
       name: "Fatima Anani",
-      url: "https://fatimaanani.dev/",
+      url: `${SITE_URL}/`,
       jobTitle: "Full-Stack Developer",
 
       description:
