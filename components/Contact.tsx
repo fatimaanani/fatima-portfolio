@@ -532,7 +532,7 @@ export default function Contact() {
             <a
               href="https://github.com/fatimaanani"
               target="_blank"
-              rel="noreferrer"
+              rel="me noreferrer"
               className="contact-social contact-social-github"
               aria-label="GitHub"
             >
@@ -561,7 +561,7 @@ export default function Contact() {
             <a
               href="https://www.linkedin.com/in/fatimaanani02/"
               target="_blank"
-              rel="noreferrer"
+              rel="me noreferrer"
               className="contact-social contact-social-linkedin"
               aria-label="LinkedIn"
             >

@@ -151,7 +151,10 @@ stars.forEach((star, index) => {
           <h2>
             ABOUT
 
-            <span className="about-heading-sparkle">
+            <span
+              className="about-heading-sparkle"
+              aria-hidden="true"
+            >
               ✦
             </span>
           </h2>

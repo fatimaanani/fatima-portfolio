@@ -78,7 +78,7 @@ export default function HowIBuild() {
 
           <h2>
             HOW I BUILD
-            <span>✦</span>
+            <span aria-hidden="true">✦</span>
           </h2>
 
           <p className="build-intro">

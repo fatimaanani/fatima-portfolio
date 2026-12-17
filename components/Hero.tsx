@@ -158,7 +158,7 @@ export default function Hero({ startTyping }: HeroProps) {
             <br />
             software that
             <br />
-            feel <span>good</span> to use.
+            feels <span>good</span> to use.
           </motion.h1>
 
           <motion.p
@@ -178,8 +178,10 @@ export default function Hero({ startTyping }: HeroProps) {
               ease: [0.22, 1, 0.36, 1],
             }}
           >
-            Computer Science graduate working across web,
-            mobile, AI &amp; full-stack development.
+            I&apos;m Fatima Anani, a software engineer and
+            Computer Science graduate from Lebanese
+            International University (LIU), building across
+            web, mobile and AI.
           </motion.p>
 
           <motion.div

@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
-import StructuredData from "@/components/StructuredData";
-import { SITE_URL } from "@/lib/site";
+import {
+  SITE_DESCRIPTION,
+  SITE_TITLE,
+  SITE_URL,
+} from "@/lib/site";
 
 import {
   Space_Grotesk,
@@ -33,9 +36,8 @@ const ibmPlexMono = IBM_Plex_Mono({
 
 export const metadata: Metadata = {
     metadataBase: new URL(SITE_URL),
-  title: "Fatima Anani | Portfolio",
-  description:
-    "Portfolio of Fatima Anani, a Computer Science graduate building thoughtful web, mobile, and AI-powered experiences.",
+  title: SITE_TITLE,
+  description: SITE_DESCRIPTION,
 };
 
 export default function RootLayout({
@@ -48,7 +50,6 @@ export default function RootLayout({
       <body
         className={`${spaceGrotesk.variable} ${manrope.variable} ${ibmPlexMono.variable}`}
       >
-        <StructuredData />
         <ScrollToTopOnRefresh />
         <GlobalSparkleTrail />
 

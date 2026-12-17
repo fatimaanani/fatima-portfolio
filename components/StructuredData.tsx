@@ -7,17 +7,22 @@ export default function StructuredData() {
     "@type": "ProfilePage",
     "@id": `${SITE_URL}/#profile`,
     url: `${SITE_URL}/`,
-    name: "Fatima Anani | Full-Stack Developer",
+    name: "Fatima Anani | Software Engineer & Full-Stack Developer",
 
     mainEntity: {
       "@type": "Person",
       "@id": `${SITE_URL}/#person`,
       name: "Fatima Anani",
+      givenName: "Fatima",
+      familyName: "Anani",
       url: `${SITE_URL}/`,
-      jobTitle: "Full-Stack Developer",
+      jobTitle: [
+        "Software Engineer",
+        "Full-Stack Developer",
+      ],
 
       description:
-        "Computer Science graduate and full-stack developer working across web development, mobile applications, applied AI, NLP, and interface design.",
+        "Software engineer, full-stack developer and freelance web developer based in Lebanon. Computer Science graduate from Lebanese International University (LIU), working across web development, mobile applications, applied AI, NLP, and interface design.",
 
       homeLocation: {
         "@type": "Place",
@@ -27,6 +32,8 @@ export default function StructuredData() {
       alumniOf: {
         "@type": "CollegeOrUniversity",
         name: "Lebanese International University",
+        alternateName: "LIU",
+        url: "https://liu.edu.lb/",
       },
 
       sameAs: [

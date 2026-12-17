@@ -17,7 +17,7 @@ export default function Footer() {
       <div className="footer-inner">
         <div className="footer-left">
           <span>fatima.anani</span>
-          <span>© 2026</span>
+          <span>© 2026 Fatima Anani</span>
         </div>
 
         <p className="footer-center">

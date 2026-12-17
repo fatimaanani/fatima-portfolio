@@ -87,7 +87,7 @@ export default function Projects() {
 
           <h2>
             PROJECTS
-            <span>✦</span>
+            <span aria-hidden="true">✦</span>
           </h2>
 
           <p>
@@ -199,7 +199,7 @@ export default function Projects() {
           <a
             href="https://github.com/fatimaanani"
             target="_blank"
-            rel="noreferrer"
+            rel="me noreferrer"
           >
             visit github ↗
           </a>
